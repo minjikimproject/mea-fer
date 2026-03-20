@@ -1,0 +1,5 @@
+version: "1.0"
+frame:
+  name: deploy
+  enabled: true
+  config: ldq
